@@ -3,9 +3,9 @@
 ```shell
 docker run -d \
   --name=meme-generator \
-  -p 2233:2233 \
+  -p 2244:2244 \
   --restart always \
-  meetwq/meme-generator:latest
+  lovely02/meme-generator:latest
 ```
 
 运行后可通过 api 方式调用
@@ -35,7 +35,7 @@ docker run -d \
 ```shell
 docker run -d \
   --name=meme-generator \
-  -p 2233:2233 \
+  -p 2244:2244 \
   --restart always \
   -v <YOUR_DATA_DIR>:/data \
   -e MEME_DIRS='["/data/memes"]' \
@@ -45,5 +45,5 @@ docker run -d \
   -e BAIDU_TRANS_APPID=<YOUR_BAIDU_TRANS_APPID> \
   -e BAIDU_TRANS_APIKEY=<YOUR_BAIDU_TRANS_APIKEY> \
   -e LOG_LEVEL='INFO' \
-  meetwq/meme-generator:main
+  lovely02/meme-generator:main
 ```
