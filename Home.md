@@ -1,1 +1,5 @@
-欢迎访问 meme-generator 的 Wiki
+# meme-generator
+
+This Wiki contains more detailed documentation and examples.
+
+The pages are linked in the box shown right -->
