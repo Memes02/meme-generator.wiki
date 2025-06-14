@@ -125,7 +125,7 @@ def meme_doc(meme: Meme) -> str:
         if examples := args.args_examples:
             preview_image = "\n\n".join(
                 [
-                    f"> 参数：{example.json(exclude={'user_infos'})}\n\n"
+                    f"> 参数：{example.model_dump_json(exclude={'user_infos'})}\n\n"
                     + image_doc(meme.key + f"_instance{i}")
                     for i, example in enumerate(examples)
                 ]
