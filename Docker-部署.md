@@ -3,7 +3,7 @@
 ```shell
 docker run -d \
   --name=meme-generator \
-  -p 2244:2244 \
+  -p 2233:2233\
   --restart always \
   lovely02/meme-generator:latest
 ```
@@ -35,7 +35,7 @@ docker run -d \
 ```shell
 docker run -d \
   --name=meme-generator \
-  -p 2244:2244 \
+  -p 2233:2233\
   --restart always \
   -v <YOUR_DATA_DIR>:/data \
   -e MEME_DIRS='["/data/memes"]' \
